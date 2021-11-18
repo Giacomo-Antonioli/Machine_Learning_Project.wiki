@@ -1,2 +1,2 @@
 Welcome to the Machine_Learning_Project wiki!
-![myimage](https://imgur.com/CiIaSiL)
+![myimage](https://i.imgur.com/CiIaSiL.png)
